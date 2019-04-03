@@ -20,7 +20,13 @@ Game Title: Battleship
 
 ## List of any files not being used (if any)
 1. src/model/AIHardPlayer.vb - They game remains the same difficulty even when hard mode is chosen in the setup 
-2. src/model/AIMediumPlayer.vb - They game remains the same difficulty even when hard mode is chosen in the setup 
+2. src/model/AIMediumPlayer.vb - They game remains the same difficulty even when medium mode is chosen in the setup 
+
+## Coding Standards
+1. Comments should be added to each function to explain the purpose of each methods.
+2. A main comment should be added to each class to briefly explain the purpose of the class.
+3. Adequate spacing and proper arrangement of codes should be use to increase readability. 
+4. Classes and functions should be named meaningfully. e.g. ResultOfAttack.vb.
 
 ## Existing code documentation
 There are comments in each of the source code files defining what the code is supposed to do. All the comments are pretty clear and easy to understand. The existing code documentations that can be found are the comments in the source codes.
