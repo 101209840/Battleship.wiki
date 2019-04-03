@@ -5,9 +5,7 @@
 3. Ivan Chandra  
 Game Title: Battleship
 ## Functional issues
-### Game starts
-Program runs well except siren.wav file can't be found.
-### Placement of the ship screen
+### Placement of the ship screen(bugs)
 1. Ship cannot be drag to the position player wanted to place.
 2. Ship cannot move it vertically or horizontally.
 3. Ship sometimes went missing when player trying to drag it to the position they wanted to place.
@@ -18,15 +16,10 @@ Program runs well except siren.wav file can't be found.
 3. Player can move their ship vertically or horizontally
 4. Make sure the ship won't gone missing when player try to place their ship
 5. Play button must be always functioning
+6. Program runs well except siren.wav file can't be found. siren.wav should be added
 
 ## List of any files not being used (if any)
 1. src/model/AIHardPlayer.vb - They game remains the same difficulty even when hard mode is chosen in the setup 
 2. src/model/AIMediumPlayer.vb - They game remains the same difficulty even when hard mode is chosen in the setup 
-
-## Coding Standards
-1. Comments should be added to explain each methods
-2. Comments should be added to each class to explain the function
-3. Adequate spacing should be used to code.
-4. Methods, function, class, objects should have names that suggest what they do. (e.g AttackResults.vb) 
 
 
