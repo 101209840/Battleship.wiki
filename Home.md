@@ -14,7 +14,7 @@ Program runs well except siren.wav file can't be found.
 4. Play button at placement of the ship screen cannot work sometimes.
 
 
-###List of any files not being used (if any)
+##List of any files not being used (if any)
 1. src/model/AIHardPlayer.vb - They game remains the same difficulty even when hard mode is chosen in the setup 
 2. src/model/AIMediumPlayer.vb - They game remains the same difficulty even when hard mode is chosen in the setup 
 
