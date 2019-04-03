@@ -23,4 +23,10 @@ Program runs well except siren.wav file can't be found.
 1. src/model/AIHardPlayer.vb - They game remains the same difficulty even when hard mode is chosen in the setup 
 2. src/model/AIMediumPlayer.vb - They game remains the same difficulty even when hard mode is chosen in the setup 
 
+## Coding Standards
+1. Comments should be added to explain each methods
+2. Comments should be added to each class to explain the function
+3. Adequate spacing should be used to code.
+4. Methods, function, class, objects should have names that suggest what they do. (e.g AttackResults.vb) 
+
 
