@@ -22,4 +22,5 @@ Game Title: Battleship
 1. src/model/AIHardPlayer.vb - They game remains the same difficulty even when hard mode is chosen in the setup 
 2. src/model/AIMediumPlayer.vb - They game remains the same difficulty even when hard mode is chosen in the setup 
 
-
+## Existing code documentation
+There are comments in each of the source code files defining what the code is supposed to do. All the comments are pretty clear and easy to understand. The existing code documentations that can be found are the comments in the source codes.
