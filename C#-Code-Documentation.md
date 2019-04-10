@@ -5,6 +5,9 @@
 * Fix all the errors and warnings that showed up.
 * Once all fixed, the code should be able to run.
 # Actions to Fix Missing Code Documentation
+* We divided the converted cs code among the 3 team members
+* Each team member find the missing code documentation
+* Each team member fill in the missing code documentation according to the method's functionality.
 # Side-by-side functionality testing of VB code and C# code
 ## VB and C# Main Menu
 ### ![](https://user-images.githubusercontent.com/48543696/55846651-13086b00-5b79-11e9-9aac-dce979f57a42.JPG) VB MainMenu
