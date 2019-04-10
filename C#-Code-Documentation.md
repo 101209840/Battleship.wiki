@@ -12,6 +12,21 @@
 ## VB and C# Setup Button
 ### ![](https://user-images.githubusercontent.com/48543696/55846616-e2c0cc80-5b78-11e9-988b-015b7bd3c486.JPG) VB Setup Button
 ### ![](https://user-images.githubusercontent.com/48543696/55846604-d5a3dd80-5b78-11e9-87a7-0e94b576140d.JPG) C# Setup Button
+## VB and C# Score'screen 
+### ![](https://user-images.githubusercontent.com/48543696/55846514-83fb5300-5b78-11e9-9b67-911606a7817b.JPG) VB Score Screen
+### ![](https://user-images.githubusercontent.com/48543696/55846498-780f9100-5b78-11e9-9c4a-d78351936638.JPG) C# Score Screen
+## VB and C# Placement of ship
+### ![](https://user-images.githubusercontent.com/48543696/55846567-b9a03c00-5b78-11e9-85be-cfe11a1d2cc3.JPG) VB Placement of ship
+### ![](https://user-images.githubusercontent.com/48543696/55846549-a7260280-5b78-11e9-9fab-3d816324e929.JPG) C# Placement of ship
+## VB and C# Gamplay Screen
+### ![](https://user-images.githubusercontent.com/48543696/55846429-40084e00-5b78-11e9-80c7-993327cf6a1a.JPG) VB Gameplay Screen
+### ![](https://user-images.githubusercontent.com/48543696/55846402-2830ca00-5b78-11e9-9daf-6fbfc6bbc377.JPG) C# Gameplay Screen
+## VB and C# Return, Surrender and Quite button 
+### ![](https://user-images.githubusercontent.com/48543696/55846475-68904800-5b78-11e9-8702-595e25b4411a.JPG) VB Return, Surrender and Quite button
+### ![](https://user-images.githubusercontent.com/48543696/55846446-50202d80-5b78-11e9-9a03-b67f53b8c83a.JPG) C# Return, Surrender and Quite button
+
+
+
 
 
 
