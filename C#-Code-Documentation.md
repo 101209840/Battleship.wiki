@@ -31,3 +31,4 @@
 2. Ship cannot move it vertically or horizontally.
 3. Ship sometimes went missing when player trying to drag it to the position they wanted to place.
 4. Play button at placement of the ship screen cannot work sometimes.
+5. Ai Easy, Medium and Hard mode does not work
