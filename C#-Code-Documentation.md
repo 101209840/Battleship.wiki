@@ -31,3 +31,9 @@
 
 
 # Missing features, bugs, extension ideas
+## Missing Features and Bugs
+### Placement of the ship screen(bugs)
+1. Ship cannot be drag to the position player wanted to place.
+2. Ship cannot move it vertically or horizontally.
+3. Ship sometimes went missing when player trying to drag it to the position they wanted to place.
+4. Play button at placement of the ship screen cannot work sometimes.
