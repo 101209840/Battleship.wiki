@@ -4,6 +4,6 @@
 * Once everything is in the solution, try to build and find the errors in the code.
 * Fix all the errors and warnings that showed up.
 * Once all fixed, the code should be able to run.
-# Missing Code Documentation
+# Actions to Fix Missing Code Documentation
 # Side-by-side functionality testing of VB code and C# code
 # Missing features, bugs, extension ideas
