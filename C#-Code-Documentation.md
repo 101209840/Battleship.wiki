@@ -25,14 +25,8 @@
 ### ![](https://user-images.githubusercontent.com/48543696/55846475-68904800-5b78-11e9-8702-595e25b4411a.JPG) VB Return, Surrender and Quite button
 ### ![](https://user-images.githubusercontent.com/48543696/55846446-50202d80-5b78-11e9-9a03-b67f53b8c83a.JPG) C# Return, Surrender and Quite button
 
-
-
-
-
-
 # Missing features, bugs, extension ideas
 ## Missing Features and Bugs
-### Placement of the ship screen(bugs)
 1. Ship cannot be drag to the position player wanted to place.
 2. Ship cannot move it vertically or horizontally.
 3. Ship sometimes went missing when player trying to drag it to the position they wanted to place.
