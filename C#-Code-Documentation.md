@@ -37,3 +37,6 @@
 5. Ai Easy, Medium and Hard mode does not work
 ## Extension Ideas
 * Any extension ideas in the future will be added here.
+* Add Challenged mode: AI can have 2 opportunities to attack in one turn
+* Add "You lose" screen to be added
+* Add sounds when ships are down.
