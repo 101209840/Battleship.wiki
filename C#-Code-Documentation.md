@@ -40,3 +40,6 @@
 * Add Challenged mode: AI can have 2 opportunities to attack in one turn
 * Add "You lose" screen to be added
 * Add sounds when ships are down.
+* Add instruction to show players how the game works
+* Add mute and unmute button
+* Add start time and current time when the user started the game to show users how long they use to finish one game.
