@@ -35,7 +35,7 @@
 3. Ship sometimes went missing when player trying to drag it to the position they wanted to place.
 4. Play button at placement of the ship screen cannot work sometimes.
 5. Ai Easy, Medium and Hard mode does not work
-6. The highscore doesn't record down the previous player's record.
+6. The highscore doesn't record down the previous player's record after the game is reopen.
 ## Extension Ideas
 * Any extension ideas in the future will be added here.
 * Add Challenged mode: AI can have 2 opportunities to attack in one turn
