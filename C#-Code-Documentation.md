@@ -45,3 +45,4 @@
 * Add mute and unmute button
 * Add start time and current time when the user started the game to show users how long they use to finish one game.
 * Add feature that shows player how many enemy ship is left.
+* Revealing ship functions, where you can see where the enemy ships are.
