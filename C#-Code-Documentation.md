@@ -46,3 +46,7 @@
 * Add start time and current time when the user started the game to show users how long they use to finish one game.
 * Add feature that shows player how many enemy ship is left.
 * Revealing ship functions, where you can see where the enemy ships are.
+## Extension Ideas Sprint 2
+* Insane Mode: Player get limited number of shot chance.
+* UI Add image on instruction feature
+* UI Add sound effect when ship is destroyed
